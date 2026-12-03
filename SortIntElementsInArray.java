@@ -2,7 +2,7 @@ package learningJava;
 
 import java.util.Arrays;
 
-public class SortElementsInArray
+public class SortIntElementsInArray
 {
 
 	public static void main(String[] args) {
